@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080914">
+  <title>PIXORA | Visual Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#">PIXORA<span>.</span></a>
+  <div class="nav-label">CREATIVE VISUAL EXPERIENCE</div>
+  <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">☀</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">DISCOVER • EXPLORE • CREATE</span>
+      <h1>Every picture<br>has a <span>story.</span></h1>
+      <p>A collection of beautiful moments, places and digital creativity.</p>
+      <a href="#gallery" class="explore-btn">Explore Gallery ↓</a>
+    </div>
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="hero-circle">P.</div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div><strong id="totalCount">0</strong><span>PHOTOGRAPHS</span></div>
+    <div><strong>03</strong><span>CATEGORIES</span></div>
+    <div><strong id="favoriteCount">0</strong><span>FAVORITES</span></div>
+  </section>
+
+  <section id="gallery" class="gallery-section">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">THE COLLECTION</span>
+        <h2>Explore Gallery<span>.</span></h2>
+      </div>
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Search photos...">
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter active" data-filter="all">All Photos</button>
+        <button class="filter" data-filter="nature">Nature</button>
+        <button class="filter" data-filter="city">City</button>
+        <button class="filter" data-filter="technology">Tech</button>
+        <button class="filter" data-filter="favorites">♥ Favorites</button>
+      </div>
+      <select id="sortSelect" aria-label="Sort photos">
+        <option value="default">Default order</option>
+        <option value="az">Name A–Z</option>
+        <option value="za">Name Z–A</option>
+      </select>
+    </div>
+
+    <div class="gallery" id="galleryGrid"></div>
+    <p id="emptyMessage" class="empty-message" hidden>No photographs found.</p>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="closeBtn" aria-label="Close">×</button>
+  <button class="lightbox-arrow left" id="prevBtn" aria-label="Previous">❮</button>
+
+  <div class="preview-content">
+    <img id="previewImage" src="" alt="Full size photograph">
+    <div class="preview-details">
+      <div>
+        <h3 id="previewTitle"></h3>
+        <p id="previewCategory"></p>
+      </div>
+      <span id="previewCounter"></span>
+    </div>
+  </div>
+
+  <button class="lightbox-arrow right" id="nextBtn" aria-label="Next">❯</button>
+</div>
+
+<footer>
+  <a class="logo" href="#">PIXORA<span>.</span></a>
+  <p>Designed & Developed by Praveen Kumar</p>
+  <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
